@@ -2,6 +2,8 @@
 
 Dune Fennec is a pixel-art waitlist with a desert intro, a portrait gallery, and four X quests. The Google Apps Script web app saves completed wallet submissions in Google Sheets.
 
+[Open the live Dune Fennec waitlist](https://script.google.com/macros/s/AKfycby7NIm8hd51CKh3tiu5i9RUmv0rfeLVBH6KdWqiyF7o1AuqbzBqlElX9sJyNJnRXdM_/exec)
+
 ## Deploy with Google Apps Script
 
 1. Open the Google Sheet that will receive the waitlist. Copy the spreadsheet ID from its URL between `/d/` and `/edit`.
