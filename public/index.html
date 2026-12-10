@@ -5,6 +5,7 @@
   <title>Dune Fennec</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#111022">
+  <link rel="canonical" href="https://dune-fennec.vercel.app/">
   <meta name="description" content="Meet the Dune Fennec pixel art collection and complete four quests to join the waitlist.">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
 <style>
@@ -432,18 +433,18 @@ input::placeholder { color: #b2a9c5; }
   <a class="skip" id="skip-content" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="#" data-route="" data-nav="overview" aria-current="page">
+      <a class="brand" href="#" aria-current="page">
         <img data-art="1" width="40" height="40" alt="">
         <span>DUNE FENNEC</span>
       </a>
       <nav aria-label="Main navigation">
-        <a class="collection-link" href="#fennecs" data-route="fennecs">The Fennecs</a>
-        <a class="button primary header-cta" href="#quests" data-route="quests" data-nav="quests">Join waitlist</a>
+        <a class="collection-link" href="#fennecs">The Fennecs</a>
+        <a class="button primary header-cta" href="https://dune-fennec.vercel.app/quests">Join waitlist</a>
       </nav>
     </div>
   </header>
   <main id="main" tabindex="-1">
-    <div class="view overview" data-page="overview">
+    <div class="overview">
       <section class="hero-surface" aria-labelledby="hero-title">
         <div class="shell hero">
           <div class="hero-copy">
@@ -451,7 +452,7 @@ input::placeholder { color: #b2a9c5; }
             <h1 id="hero-title">WANDER THE DUNES.<em>OWN A FENNEC.</em></h1>
             <p class="hero-description">Meet 5,555 pixel fennecs on Robinhood Chain. Complete four quests to join the waitlist.</p>
             <div class="actions hero-actions">
-              <a class="button primary large" id="hero-action" href="#quests" data-route="quests"><span>Join the waitlist</span></a>
+              <a class="button primary large" id="hero-action" href="https://dune-fennec.vercel.app/quests"><span>Join the waitlist</span></a>
               <a class="button outline large" href="https://x.com/DuneFennecc" target="_blank" rel="noopener">Follow on X</a>
             </div>
           </div>
@@ -522,112 +523,14 @@ input::placeholder { color: #b2a9c5; }
             <h2>Born in the Night Desert</h2>
             <p>Crowns, outfits, moods, and backgrounds give each pixel fennec its own look. Some guard the dunes, some chase the sun, and some dream under the stars.</p>
           </div>
-          <a class="button outline" href="#quests" data-route="quests">Get on the list</a>
+          <a class="button outline" href="https://dune-fennec.vercel.app/quests">Get on the list</a>
         </div>
       </section>
     </div>
-    <section class="view inner-view quests-view" data-page="quests" aria-labelledby="quests-title" hidden>
-      <div class="view-header">
-        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> WAITLIST QUESTS</p>
-        <h1 id="quests-title" tabindex="-1">Complete the quests</h1>
-        <p>Save your X username to start. Finish all four quests to unlock wallet submission.</p>
-      </div>
-      <div class="quest-layout">
-        <aside class="progress-box" aria-label="Quest progress">
-          <div class="progress-label"><strong>Your progress</strong><span id="progress-count">0 / 4</span></div>
-          <progress id="quest-progress" value="0" max="4" aria-label="Completed quests"></progress>
-          <p id="progress-note">Your progress is saved in this browser.</p>
-        </aside>
-
-        <div>
-          <form class="username-form" data-form="username" novalidate>
-            <label for="x-username">Your X username</label>
-            <div class="field-row">
-              <input id="x-username" name="username" type="text" placeholder="@yourhandle" maxlength="16" autocomplete="username" autocapitalize="off" spellcheck="false" required>
-              <button class="button primary" id="save-username" type="submit">Save username</button>
-            </div>
-            <p class="username-saved" id="username-saved" hidden></p>
-          </form>
-          <p class="notice" id="quest-notice" role="status" hidden></p>
-          <ol class="quest-list" id="quest-list">
-            <li class="quest" data-step="0">
-              <div class="quest-heading"><span class="step-index" aria-hidden="true">01</span><h2>Follow Dune Fennec</h2><span class="step-status"></span></div>
-              <div class="quest-content" hidden>
-                <p>Follow <strong>@DuneFennecc</strong> on X, then confirm below.</p>
-                <div class="actions"><a class="button outline" href="https://x.com/intent/follow?screen_name=DuneFennecc" target="_blank" rel="noopener">Follow on X</a><button class="button primary" type="button" data-confirm="follow">I followed</button></div>
-              </div>
-            </li>
-            <li class="quest" data-step="1">
-              <div class="quest-heading"><span class="step-index" aria-hidden="true">02</span><h2>Like + repost</h2><span class="step-status"></span></div>
-              <div class="quest-content" hidden>
-                <p>Open the profile and like and repost the pinned waitlist announcement.</p>
-                <div class="actions"><a class="button outline" href="https://x.com/DuneFennecc" target="_blank" rel="noopener">Find the pinned post</a><button class="button primary" type="button" data-confirm="boost">I liked and reposted</button></div>
-              </div>
-            </li>
-            <li class="quest" data-step="2">
-              <div class="quest-heading"><span class="step-index" aria-hidden="true">03</span><h2>Drop a comment</h2><span class="step-status"></span></div>
-              <div class="quest-content" hidden>
-                <p>Reply to the pinned announcement. Copy the link to your own reply and paste it here.</p>
-                <a class="button outline" href="https://x.com/DuneFennecc" target="_blank" rel="noopener">Find the pinned post</a>
-                <form data-form="reply" class="input-form" novalidate>
-                  <label for="reply-url">Link to your comment</label>
-                  <div class="field-row"><input id="reply-url" name="url" type="url" inputmode="url" maxlength="400" placeholder="https://x.com/you/status/…" required><button class="button primary" type="submit">Save link</button></div>
-                </form>
-              </div>
-            </li>
-            <li class="quest" data-step="3">
-              <div class="quest-heading"><span class="step-index" aria-hidden="true">04</span><h2>Publish your own post</h2><span class="step-status"></span></div>
-              <div class="quest-content" hidden>
-                <p>Write a post about Dune Fennec on X. Paste the link to your post to finish the quests.</p>
-                <a class="button outline" href="https://x.com/intent/tweet?text=Exploring%20the%20Dune%20Fennec%20pixel%20collection%20%40DuneFennecc" target="_blank" rel="noopener">Write a post on X</a>
-                <form data-form="post" class="input-form" novalidate>
-                  <label for="post-url">Link to your post</label>
-                  <div class="field-row"><input id="post-url" name="url" type="url" inputmode="url" maxlength="400" placeholder="https://x.com/you/status/…" required><button class="button primary" type="submit">Finish quests</button></div>
-                </form>
-              </div>
-            </li>
-          </ol>
-          <a class="button primary wallet-link" id="quests-wallet" href="#wallet" data-route="wallet" aria-disabled="true" hidden>Continue to wallet</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="view inner-view" data-page="wallet" aria-labelledby="wallet-title" hidden>
-      <div class="view-header">
-        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> WAITLIST ENTRY</p>
-        <h1 id="wallet-title" tabindex="-1">Drop your wallet</h1>
-        <p>Submit your public wallet address to join the Dune Fennec waitlist.</p>
-      </div>
-      <div class="wallet-panel">
-        <div class="wallet-details">
-          <p class="notice" id="wallet-notice" role="status" hidden></p>
-          <div id="wallet-locked">
-            <span class="wallet-symbol" aria-hidden="true">◇</span>
-            <h2>Wallet locked</h2><p>Complete all four quests to open wallet submission.</p>
-            <a class="button outline" href="#quests" data-route="quests">Go to quests</a>
-          </div>
-          <form id="wallet-form" data-form="wallet" novalidate hidden>
-            <label for="wallet-address">Public wallet address</label>
-            <p class="form-hint" id="wallet-hint">Ethereum-compatible addresses (0x…) and Solana addresses are accepted.</p>
-            <input id="wallet-address" name="address" type="text" autocapitalize="off" spellcheck="false" maxlength="80" placeholder="Paste your public address" aria-describedby="wallet-hint" required>
-            <button class="button primary large" type="submit">Submit wallet</button>
-          </form>
-          <div id="wallet-complete" hidden>
-            <span class="wallet-symbol" aria-hidden="true">✓</span>
-            <h2>You're on the waitlist</h2><p>Your wallet entry has been saved.</p>
-            <div class="address-output" id="saved-address"></div>
-            <a class="button outline" href="#" data-route="">Back to overview</a>
-          </div>
-        </div>
-        <img class="wallet-art" data-art="3" alt="Sun Trickster, an orange fennec in turquoise goggles and a gold sun crown" width="1024" height="1024">
-      </div>
-    </section>
-
-    <noscript><p class="notice shell">Enable JavaScript to view the gallery and join the waitlist.</p></noscript>
   </main>
   <footer class="footer">
     <div class="shell footer-inner">
-      <a href="#" data-route="">DUNE FENNEC</a>
+      <a href="#">DUNE FENNEC</a>
       <a href="https://x.com/DuneFennecc" target="_blank" rel="noopener">@DuneFennecc on X</a>
     </div>
   </footer>
@@ -658,58 +561,15 @@ const gallery = [
   ['Rose Regent', 'A pink fennec with a gold crown and burgundy cape'],
 ];
 const get = (id) => document.getElementById(id);
-const views = [...document.querySelectorAll('[data-page]')];
-const nav = [...document.querySelectorAll('[data-nav]')];
-const questCards = [...document.querySelectorAll('.quest')];
-const steps = ['follow', 'boost', 'reply', 'post', 'wallet'];
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const marquee = document.querySelector('.marquee');
 const marqueeTrack = marquee.querySelector('.mq-track');
 const marqueeRun = marqueeTrack.firstElementChild;
-let state = { step: 0, username: null, wallet: null };
 let imageIndex = 0;
 let playing = !motion.matches;
 let pauseForHover = false;
 let pauseForFocus = false;
 let timer;
-let busy = false;
-
-let activePage = 'overview';
-let activeFragment = '';
-
-async function requestWaitlist(action, field) {
-  const request = action ? {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ action, ...field }),
-  } : {};
-  const response = await fetch('/api/waitlist', { ...request, cache: 'no-store' });
-  const result = await response.json();
-  return { ...result, ok: response.ok && result.ok !== false };
-}
-
-function applyLocation(fragment, focus) {
-  const next = ['quests', 'wallet', 'fennecs'].includes(fragment) ? fragment : '';
-  activeFragment = next;
-  activePage = next === 'quests' || next === 'wallet' ? next : 'overview';
-  renderRoute(focus);
-  if (next !== 'fennecs') return;
-  const intro = get('site-intro');
-  const scroll = () => {
-    if (activeFragment === 'fennecs') get('fennecs').scrollIntoView();
-  };
-  if (intro.open) intro.addEventListener('close', scroll, { once: true });
-  else scroll();
-}
-
-function goTo(fragment) {
-  if (fragment !== activeFragment) history.pushState({}, '', routeHref(fragment));
-  applyLocation(fragment, true);
-}
-
-const routeHref = fragment => fragment ? '#' + fragment : location.pathname + location.search;
-for (const link of document.querySelectorAll('[data-route]')) link.href = routeHref(link.dataset.route);
-for (const img of document.querySelectorAll('[data-art]')) img.src = portraitAssets[Number(img.dataset.art) - 1];
 
 function playSiteIntro() {
   if (motion.matches) return;
@@ -725,7 +585,7 @@ function playSiteIntro() {
 
 function scheduleGallery() {
   clearTimeout(timer);
-  if (playing && !pauseForHover && !pauseForFocus && currentPage() === 'overview' && !document.hidden) {
+  if (playing && !pauseForHover && !pauseForFocus && !document.hidden) {
     timer = setTimeout(() => showImage(imageIndex + 1), 4400);
   }
 }
@@ -793,150 +653,25 @@ carousel.addEventListener('focusout', (event) => {
 motion.addEventListener('change', () => { playing = !motion.matches; updatePlayButton(); });
 document.addEventListener('visibilitychange', scheduleGallery);
 
-function currentPage() {
-  return activePage;
-}
-
-function renderRoute(focus = false) {
-  const page = currentPage();
-  for (const view of views) view.hidden = view.dataset.page !== page;
-  for (const link of nav) {
-    if (link.dataset.nav === page) link.setAttribute('aria-current', 'page');
-    else link.removeAttribute('aria-current');
+const entryPage = { '#quests': '/quests', '#wallet': '/wallet' }[location.hash];
+if (entryPage) {
+  location.replace('https://dune-fennec.vercel.app' + entryPage);
+} else {
+  for (const img of document.querySelectorAll('[data-art]')) {
+    img.src = portraitAssets[Number(img.dataset.art) - 1];
   }
-  document.title = { overview: 'Dune Fennec — Waitlist', quests: 'Quests — Dune Fennec', wallet: 'Wallet — Dune Fennec' }[page];
-  if (focus) {
-    window.scrollTo(0, 0);
-    (page === 'overview' ? get('main') : get(`${page}-title`)).focus({ preventScroll: true });
-  }
-  scheduleGallery();
-}
-
-function renderProgress() {
-  const { step, username, wallet } = state;
-  const done = Math.min(step, 4);
-  const usernameField = get('x-username');
-  const savedUsername = username || '';
-  if (usernameField.dataset.saved !== savedUsername) {
-    usernameField.dataset.saved = savedUsername;
-    usernameField.value = username ? `@${username}` : '';
-  }
-  usernameField.readOnly = step >= 3;
-  get('save-username').hidden = step >= 3;
-  get('username-saved').hidden = !username;
-  get('username-saved').textContent = username ? `Saved as @${username}` : '';
-  for (const card of questCards) {
-    const index = Number(card.dataset.step);
-    const status = index < step ? 'done' : username && index === step ? 'active' : 'locked';
-    card.dataset.state = status;
-    card.querySelector('.step-status').textContent = { done: 'Done', active: 'Available', locked: 'Locked' }[status];
-    card.querySelector('.quest-content').hidden = status !== 'active';
-  }
-  get('quest-progress').value = done;
-  get('progress-count').textContent = `${done} / 4`;
-  get('progress-note').textContent = wallet ? 'Your entry is saved.' : done === 4 ? 'All quests complete. The wallet step is open.' : 'Your progress is saved in this browser.';
-  const walletLink = get('quests-wallet');
-  walletLink.hidden = step < 4;
-  walletLink.setAttribute('aria-disabled', String(step < 4));
-  walletLink.textContent = wallet ? 'View your entry' : 'Continue to wallet';
-  get('wallet-locked').hidden = step >= 4;
-  get('wallet-form').hidden = step !== 4;
-  get('wallet-complete').hidden = !wallet;
-  get('saved-address').textContent = wallet || '';
-  const hero = get('hero-action');
-  hero.dataset.route = step >= 4 ? 'wallet' : 'quests';
-  hero.href = routeHref(hero.dataset.route);
-  get('hero-action').lastElementChild.textContent = wallet ? 'View your waitlist entry' : username || step > 0 ? 'Continue your entry' : 'Join the waitlist';
-}
-
-function notice(message, isError = false) {
-  const target = get(currentPage() === 'wallet' ? 'wallet-notice' : 'quest-notice');
-  target.hidden = !message;
-  target.dataset.error = String(isError);
-  target.textContent = message;
-}
-
-async function advance(action, field = {}) {
-  if (busy || (action !== 'username' && steps[state.step] !== action)) return;
-  const unlocking = action === 'username' && !state.username;
-  busy = true;
-  notice('');
-  const submitters = [...document.querySelectorAll('[data-confirm], [data-form] button[type="submit"]')];
-  submitters.forEach(button => { button.disabled = true; });
-  try {
-    const result = await requestWaitlist(action, field);
-    if (result.state) {
-      state = result.state;
-      renderProgress();
-    }
-    if (!result.ok) {
-      notice(result.error || 'Unable to save your progress. Try again.', true);
-      return;
-    }
-    if (action === 'username' && !unlocking) return;
-    notice(action === 'wallet' || action === 'username' ? '' : state.step === 4 ? 'All four quests complete. Continue to wallet.' : 'Quest complete. The next quest is open.');
-    if (action === 'wallet' && currentPage() === 'wallet') {
-      get('wallet-complete').querySelector('h2').setAttribute('tabindex', '-1');
-      get('wallet-complete').querySelector('h2').focus();
-    } else if (currentPage() === 'quests' && state.step < 4) {
-      const heading = questCards[state.step].querySelector('h2');
-      heading.setAttribute('tabindex', '-1');
-      heading.focus();
-    } else if (currentPage() === 'quests' && state.step === 4) {
-      get('quests-wallet').focus();
-    }
-  } catch {
-    notice('The waitlist server is unavailable. Please try again later.', true);
-  } finally {
-    busy = false;
-    submitters.forEach(button => { button.disabled = false; });
+  playSiteIntro();
+  showImage(0);
+  updatePlayButton();
+  fillMarquee();
+  new ResizeObserver(fillMarquee).observe(marquee);
+  if (location.hash === '#fennecs') {
+    const intro = get('site-intro');
+    const scrollToCollection = () => get('fennecs').scrollIntoView();
+    if (intro.open) intro.addEventListener('close', scrollToCollection, { once: true });
+    else scrollToCollection();
   }
 }
-
-document.addEventListener('click', (event) => {
-  const action = event.target.closest('[data-confirm]');
-  if (action) advance(action.dataset.confirm);
-  const link = event.target.closest('[data-route]');
-  if (!link) return;
-  if (link.getAttribute('aria-disabled') === 'true') {
-    event.preventDefault();
-    return;
-  }
-  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-  event.preventDefault();
-  goTo(link.dataset.route);
-});
-
-document.addEventListener('submit', (event) => {
-  const action = event.target.dataset.form;
-  if (!action) return;
-  event.preventDefault();
-  advance(action, Object.fromEntries(new FormData(event.target)));
-});
-get('skip-content').addEventListener('click', event => {
-  event.preventDefault();
-  get('main').focus();
-  get('main').scrollIntoView();
-});
-window.addEventListener('popstate', () => applyLocation(location.hash.slice(1), true));
-
-playSiteIntro();
-applyLocation(location.hash.slice(1), false);
-renderProgress();
-showImage(0);
-updatePlayButton();
-fillMarquee();
-new ResizeObserver(fillMarquee).observe(marquee);
-const initialState = state;
-if (location.protocol === 'http:' || location.protocol === 'https:') {
-  requestWaitlist().then(result => {
-    if (result.ok && state === initialState) {
-      state = result.state;
-      renderProgress();
-    }
-  }).catch(() => {});
-}
-
 </script>
 </body>
 </html>
