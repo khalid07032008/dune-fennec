@@ -1,0 +1,22 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://script.google.com/macros/s/AKfycby7NIm8hd51CKh3tiu5i9RUmv0rfeLVBH6KdWqiyF7o1AuqbzBqlElX9sJyNJnRXdM_/exec",
+      "permanent": false
+    },
+    {
+      "source": "/quests",
+      "destination": "https://script.google.com/macros/s/AKfycby7NIm8hd51CKh3tiu5i9RUmv0rfeLVBH6KdWqiyF7o1AuqbzBqlElX9sJyNJnRXdM_/exec#quests",
+      "permanent": false
+    },
+    {
+      "source": "/wallet",
+      "destination": "https://script.google.com/macros/s/AKfycby7NIm8hd51CKh3tiu5i9RUmv0rfeLVBH6KdWqiyF7o1AuqbzBqlElX9sJyNJnRXdM_/exec#wallet",
+      "permanent": false
+    }
+  ]
+}
